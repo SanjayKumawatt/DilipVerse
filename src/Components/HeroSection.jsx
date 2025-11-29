@@ -48,13 +48,6 @@ const HeroSection = () => {
                 About Us
               </Link>
               
-              <Link
-                to="/services"
-                className="inline-flex items-center justify-center px-8 py-4 bg-white text-gray-700 border border-gray-200 font-bold text-lg rounded-lg hover:bg-gray-50 hover:text-orange-500 transition-all duration-300 group"
-              >
-                Our Services
-                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </Link>
             </div>
           </div>
 
